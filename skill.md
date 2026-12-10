@@ -1,7 +1,3 @@
-<!-- 本文件由 GenReadme.csx 自动生成，请勿手改；内容源是 skill-elucidate 文章 index.typ。 -->
-
-- [中文-汉字](README-zh-Hant.md)
-- [中文-汉字](README-zh-Hans.md)
 
 # skill:让AI输出规范易懂的人话
 
@@ -349,10 +345,10 @@
 
 找到github仓库中的`SKILL.md`,
 
-- 简中: <https://github.com/Tsinswreng/skill-elucidate/blob/master/Langs/zh-Hans/tsinswreng-elucidate/SKILL.md>
+-  <https://github.com/xiaduan/skill-wordstransforming/blob/master/skill.md>
 
 
-手动放到项目的skill目录下(如`.agent/skills/tsinswreng-elucidate/`)。 该skill的默认名称是`tsinswreng-elucidate`, 其中`tsinswreng-`是本人名称, 充当命名空间, 无实际意义。
+手动放到项目的skill目录下(如`.agent/skills/`)。
 
 您可自行按需更改该skill任何部分的内容, 不限于名称、描述、正文等, 反正此skill就是一段自然语言文本。
 
