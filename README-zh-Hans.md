@@ -7,7 +7,7 @@
 
 此skill是我个人整理的一套**写作规范**, 来自对真实AI输出中常见毛病的归纳, 用来把模型的输出改写成**规范易懂**的人话, 并能显著**减少AI味**。 内容涵盖用词表述、行文组织、举例类比、排版等方面, 适用于AI讲解、教学、写作等场景。
 
-此skill开源在 <https://github.com/Tsinswreng/skill-elucidate>。 使用方式与一些注意要点在[文末](#文末)。 本文先展示skill的正文内容, 正文内容如下:
+
 
 ## 1 \| 使用规范的现代汉语书面语
 
@@ -350,7 +350,7 @@
 找到github仓库中的`SKILL.md`,
 
 - 简中: <https://github.com/Tsinswreng/skill-elucidate/blob/master/Langs/zh-Hans/tsinswreng-elucidate/SKILL.md>
-- 繁中: <https://github.com/Tsinswreng/skill-elucidate/blob/master/Langs/zh-Hant/tsinswreng-elucidate/SKILL.md>
+
 
 手动放到项目的skill目录下(如`.agent/skills/tsinswreng-elucidate/`)。 该skill的默认名称是`tsinswreng-elucidate`, 其中`tsinswreng-`是本人名称, 充当命名空间, 无实际意义。
 
