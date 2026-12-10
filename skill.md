@@ -345,7 +345,7 @@
 
 找到github仓库中的`SKILL.md`,
 
--  <https://github.com/xiaduan/skill-wordstransforming/blob/master/skill.md>
+-  <(https://github.com/xiaduan/words-transforming-skills/blob/master/skill.md)>
 
 
 手动放到项目的skill目录下(如`.agent/skills/`)。
